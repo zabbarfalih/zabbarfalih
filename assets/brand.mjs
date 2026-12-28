@@ -16,8 +16,8 @@ for (const [file, [text, w, icon]] of Object.entries(links))
 
 const projects = {
   "project-falihinlabs": ["falihinlabs", "Falihin Labs", ["Independent software lab: open source, security", "write-ups and articles"], "falihinlabs.com"],
-  "project-ui": ["ui", "falihinlabs/ui", ["Accessible React components for Tailwind CSS v4,", "built on Radix UI"], "github.com/falihinlabs/ui"],
-  "project-cn": ["cn", "falihinlabs/cn", ["Small, cached helper that joins class names and", "resolves Tailwind CSS v4 conflicts"], "github.com/falihinlabs/cn"],
+  "project-ui": ["ui", "@falihinlabs/ui", ["Accessible React components for Tailwind CSS v4,", "built on Radix UI"], "npmjs.com/package/@falihinlabs/ui"],
+  "project-cn": ["cn", "@falihinlabs/cn", ["Small, cached helper that joins class names and", "resolves Tailwind CSS v4 conflicts"], "npmjs.com/package/@falihinlabs/cn"],
 };
 for (const [file, [logo, title, lines, foot]] of Object.entries(projects)) {
   const mark = readFileSync(at(`logos/${logo}.svg`), "utf8").match(/<path.*\/>/s)[0];

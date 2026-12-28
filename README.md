@@ -22,9 +22,9 @@ Fullstack developer and cybersecurity researcher from Indonesia, and the person 
 
 <a href="https://falihinlabs.com"><img src="assets/project-falihinlabs.svg" width="100%" alt="Falihin Labs: independent software lab with open source, security write-ups and articles"></a>
 
-<a href="https://github.com/falihinlabs/ui"><img src="assets/project-ui.svg" width="100%" alt="falihinlabs/ui: accessible React components for Tailwind CSS v4, built on Radix UI"></a>
+<a href="https://www.npmjs.com/package/@falihinlabs/ui"><img src="assets/project-ui.svg" width="100%" alt="@falihinlabs/ui: accessible React components for Tailwind CSS v4, built on Radix UI"></a>
 
-<a href="https://github.com/falihinlabs/cn"><img src="assets/project-cn.svg" width="100%" alt="falihinlabs/cn: small, cached helper that joins class names and resolves Tailwind CSS v4 conflicts"></a>
+<a href="https://www.npmjs.com/package/@falihinlabs/cn"><img src="assets/project-cn.svg" width="100%" alt="@falihinlabs/cn: small, cached helper that joins class names and resolves Tailwind CSS v4 conflicts"></a>
 
 ## Skills
 
