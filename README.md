@@ -4,6 +4,10 @@ Fullstack developer and cybersecurity researcher from Indonesia, and the person 
 
 [Website](https://falihinlabs.com/about) · [Blog](https://falihinlabs.com/blog) · [LinkedIn](https://www.linkedin.com/in/zabbarfalih)
 
+## GitHub
+
+<a href="https://falihinlabs.com/about"><img src="https://falihinlabs.com/stats/card.svg" width="720" alt="GitHub statistics of zabbarfalih: commits, pull requests, issues, contributions, streaks, stars and languages"></a>
+
 ## What I do
 
 - **Fullstack and data engineering:** web apps, APIs, data pipelines and automation tools
