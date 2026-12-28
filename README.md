@@ -1,3 +1,5 @@
+<a href="https://falihinlabs.com/about"><img src="assets/portrait.svg" align="right" width="180" alt="Illustrated portrait of Zabbar Falih"></a>
+
 # Zabbar Falih
 
 Fullstack developer and cybersecurity researcher from Indonesia, and the person behind [Falihin Labs](https://falihinlabs.com). I build web applications, analyze data and look for the ways systems break.
