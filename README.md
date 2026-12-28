@@ -21,13 +21,10 @@ Fullstack developer and cybersecurity researcher from Indonesia, and the person 
 | [falihinlabs/ui](https://github.com/falihinlabs/ui) | Accessible React components for Tailwind CSS v4, built on Radix UI |
 | [falihinlabs/cn](https://github.com/falihinlabs/cn) | Small, cached helper that joins class names and resolves Tailwind CSS v4 conflicts |
 
-## Tools
+## Skills
 
-| Area | |
-|---|---|
-| Languages | TypeScript, JavaScript, Python, PHP, Go, Rust, Java, Kotlin, C# |
-| Web | React, Next.js, Vue, Laravel, Node.js, NestJS, Django, FastAPI |
-| Data | PostgreSQL, MySQL, MongoDB, Spark, Kafka, Pandas, scikit-learn, TensorFlow |
-| Geospatial | QGIS, ArcGIS, GeoServer, Leaflet |
-| Security | Burp Suite, Nmap, Metasploit, sqlmap, Hashcat, OWASP ZAP |
-| Operations | Docker, Linux, GitHub Actions, Jenkins |
+<img src="assets/development.svg" width="720" alt="Development: JavaScript, TypeScript, Python, PHP, Java, Kotlin, Go, Rust, C, C++, C#, React, Next.js, Vue, Angular, Laravel, Node.js, NestJS, Django, FastAPI, Spring Boot, PostgreSQL, MySQL, MongoDB, Docker, Linux and more">
+
+<img src="assets/security.svg" width="720" alt="Cybersecurity: web security, network and Active Directory testing, Burp Suite, OWASP ZAP, Metasploit, Nmap, sqlmap, Hashcat and more">
+
+<img src="assets/data.svg" width="720" alt="Data and geospatial: Pandas, NumPy, scikit-learn, TensorFlow, Spark, Kafka, Hadoop, QGIS, ArcGIS, GeoServer and more">
